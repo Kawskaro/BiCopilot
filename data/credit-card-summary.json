@@ -1,0 +1,234 @@
+[
+  {
+    "fecha": "2026-01-03",
+    "descripcion": "COMPRA MERCADOPAGO *DONDEMAR*",
+    "titular_adicional": "Titular",
+    "monto": 24890,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 24890
+  },
+  {
+    "fecha": "2026-01-05",
+    "descripcion": "COMPRA FORTNITE*",
+    "titular_adicional": "Adicional",
+    "monto": 6900,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 6900
+  },
+  {
+    "fecha": "2026-01-08",
+    "descripcion": "COMPRA GOOGLE PLAY",
+    "titular_adicional": "Adicional",
+    "monto": 2190,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 2190
+  },
+  {
+    "fecha": "2026-01-12",
+    "descripcion": "COMPRA JUMBO PORTAL NUNOA",
+    "titular_adicional": "Titular",
+    "monto": 82340,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 82340
+  },
+  {
+    "fecha": "2026-01-15",
+    "descripcion": "COMPRA RedGloba*FRANCISCO VIL",
+    "titular_adicional": "Titular",
+    "monto": 18990,
+    "cuotas_pendientes": 3,
+    "valor_cuota": 6330
+  },
+  {
+    "fecha": "2026-01-18",
+    "descripcion": "COMPRA UBER TRIP",
+    "titular_adicional": "Adicional",
+    "monto": 5480,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 5480
+  },
+  {
+    "fecha": "2026-01-24",
+    "descripcion": "COMPRA FARMACIAS AHUMADA",
+    "titular_adicional": "Titular",
+    "monto": 14720,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 14720
+  },
+  {
+    "fecha": "2026-02-02",
+    "descripcion": "COMPRA MERCADOLIBRE*TECNO",
+    "titular_adicional": "Titular",
+    "monto": 126990,
+    "cuotas_pendientes": 6,
+    "valor_cuota": 21165
+  },
+  {
+    "fecha": "2026-02-04",
+    "descripcion": "COMPRA SPOTIFY",
+    "titular_adicional": "Adicional",
+    "monto": 4190,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 4190
+  },
+  {
+    "fecha": "2026-02-06",
+    "descripcion": "COMPRA LIDER.CL",
+    "titular_adicional": "Titular",
+    "monto": 56310,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 56310
+  },
+  {
+    "fecha": "2026-02-10",
+    "descripcion": "COMPRA GOOGLE ADS",
+    "titular_adicional": "Titular",
+    "monto": 32990,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 32990
+  },
+  {
+    "fecha": "2026-02-12",
+    "descripcion": "COMPRA FORTNITE*",
+    "titular_adicional": "Adicional",
+    "monto": 11500,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 11500
+  },
+  {
+    "fecha": "2026-02-15",
+    "descripcion": "COMPRA CLINICA ALEMANA",
+    "titular_adicional": "Titular",
+    "monto": 94500,
+    "cuotas_pendientes": 4,
+    "valor_cuota": 23625
+  },
+  {
+    "fecha": "2026-02-21",
+    "descripcion": "COMPRA UBER EATS",
+    "titular_adicional": "Adicional",
+    "monto": 13240,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 13240
+  },
+  {
+    "fecha": "2026-02-26",
+    "descripcion": "COMPRA SHEIN",
+    "titular_adicional": "Adicional",
+    "monto": 28750,
+    "cuotas_pendientes": 3,
+    "valor_cuota": 9583
+  },
+  {
+    "fecha": "2026-03-01",
+    "descripcion": "COMPRA EASY",
+    "titular_adicional": "Titular",
+    "monto": 47990,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 47990
+  },
+  {
+    "fecha": "2026-03-04",
+    "descripcion": "COMPRA GOOGLE PLAY",
+    "titular_adicional": "Adicional",
+    "monto": 3190,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 3190
+  },
+  {
+    "fecha": "2026-03-08",
+    "descripcion": "COMPRA MERCADOPAGO *PETZ*",
+    "titular_adicional": "Titular",
+    "monto": 22450,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 22450
+  },
+  {
+    "fecha": "2026-03-11",
+    "descripcion": "COMPRA FALABELLA RETAIL",
+    "titular_adicional": "Titular",
+    "monto": 165900,
+    "cuotas_pendientes": 12,
+    "valor_cuota": 13825
+  },
+  {
+    "fecha": "2026-03-13",
+    "descripcion": "COMPRA UBER TRIP",
+    "titular_adicional": "Adicional",
+    "monto": 6180,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 6180
+  },
+  {
+    "fecha": "2026-03-15",
+    "descripcion": "COMPRA JUMBO PORTAL NUNOA",
+    "titular_adicional": "Titular",
+    "monto": 91340,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 91340
+  },
+  {
+    "fecha": "2026-03-17",
+    "descripcion": "COMPRA STEAMGAMES.COM",
+    "titular_adicional": "Adicional",
+    "monto": 15990,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 15990
+  },
+  {
+    "fecha": "2026-03-20",
+    "descripcion": "COMPRA MERCADOLIBRE*TECNO",
+    "titular_adicional": "Titular",
+    "monto": 45990,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 45990
+  },
+  {
+    "fecha": "2026-03-23",
+    "descripcion": "COMPRA NETFLIX.COM",
+    "titular_adicional": "Adicional",
+    "monto": 7990,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 7990
+  },
+  {
+    "fecha": "2026-03-25",
+    "descripcion": "COMPRA CLINICA ALEMANA",
+    "titular_adicional": "Titular",
+    "monto": 18250,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 18250
+  },
+  {
+    "fecha": "2026-03-28",
+    "descripcion": "COMPRA Rappi",
+    "titular_adicional": "Adicional",
+    "monto": 10480,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 10480
+  },
+  {
+    "fecha": "2026-03-29",
+    "descripcion": "COMPRA GOOGLE ADS",
+    "titular_adicional": "Titular",
+    "monto": 38990,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 38990
+  },
+  {
+    "fecha": "2026-03-31",
+    "descripcion": "COMPRA FORTNITE*",
+    "titular_adicional": "Adicional",
+    "monto": 5900,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 5900
+  },
+  {
+    "fecha": "",
+    "descripcion": "COMPRA INVALIDA",
+    "titular_adicional": "Titular",
+    "monto": 0,
+    "cuotas_pendientes": 0,
+    "valor_cuota": 0
+  }
+]
